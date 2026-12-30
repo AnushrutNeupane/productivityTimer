@@ -14,6 +14,6 @@ class Stopwatch:
 
     def elapsed(self):
         """Return total elapsed seconds, or 0.0 if not started."""
-        if self.startTime is None:
+        if self.startTime is None:  
             return 0.0
         return self.initialElapsed + (time.monotonic() - self.startTime)
