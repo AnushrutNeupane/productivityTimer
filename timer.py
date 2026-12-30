@@ -22,5 +22,11 @@ class Timer:
         """Whole seconds left, rounded up so 00:00:00 only shows when finished."""
         return math.ceil(self._secondsLeft())
 
+    def elapsed(self):
+        """Exact seconds elapsed since start(), clamped to [0, duration]."""
+        if self.endTime is None:
+            return 0.0
+        return max(0.0, min(self.duration, self.duration - self._secondsLeft()))
+
     def isFinished(self):
         return self.endTime is not None and self._secondsLeft() <= 0

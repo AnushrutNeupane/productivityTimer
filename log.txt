@@ -1,6 +1,0 @@
-Timer started at: 18:06:56 for 10 seconds
-Timer started at: 18:17:42 for 10 seconds
-Timer started at 18:19:03 for 1 minutes and 0 seconds
-Timer started at 18:19:59 for 1 minutes and 0 seconds
-Stopwatch started at: 18:21:04
-Stopwatch stopped at: 18:21:23
